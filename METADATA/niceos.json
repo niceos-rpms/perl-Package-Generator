@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-package-generator:perl-package-generator:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(Carp)",
+      "perl(ExtUtils::MakeMaker) >= 6.30",
+      "perl(Params::Util) >= 0.11",
+      "perl(Scalar::Util)",
+      "perl(Test::More) >= 0.96",
+      "perl(strict)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(Carp)",
+      "perl(Scalar::Util)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Package-Generator@1.106-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "ff9bc0f57f30f1fff25c27b555bd485d482834b9554991dc084d5fa1cc9a252d",
+  "metadata_format": 2,
+  "package_dir": "perl-Package-Generator",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Package-Generator.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Package-Generator-1.106.tar.gz",
+        "gost12": "894b3f1174350c9d8f143381780a8b0f86ca856a3f9494df890855b325f12d56",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Package-Generator-1.106.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/modules/by-module/Package/Package-Generator-1.106.tar.gz",
+        "sha256": "2097ca273f8947bd62b1c19d40e1111eb106011338ae6be9f2f37cc88911d006",
+        "size": 17042,
+        "token": "https://cpan.metacpan.org/modules/by-module/Package/Package-Generator-1.106.tar.gz",
+        "wanted": "Package-Generator-1.106.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.106-1",
+    "gost12": "c10f16ac936c03446030c51855ed6c0ec2825b8c7763f090dfff2e36fd2bb025",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Package-Generator",
+    "preprocessed_sha256": "381cc38579cb43208976af6b2c7040f739f182ade29ef5b9fbe76e5d4aba0f9f",
+    "release": "1",
+    "sha256": "4fd22e4318a5a73bc041ddfbcd3a85d1860b22ba01ab0e83e2458cfd250c14fd",
+    "summary": "Generate new packages quickly and easily",
+    "url": "https://metacpan.org/release/Package-Generator",
+    "version": "1.106"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

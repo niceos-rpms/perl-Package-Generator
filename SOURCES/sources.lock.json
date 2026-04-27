@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Package-Generator-1.106.tar.gz",
+      "gost12": "894b3f1174350c9d8f143381780a8b0f86ca856a3f9494df890855b325f12d56",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Package-Generator-1.106.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/modules/by-module/Package/Package-Generator-1.106.tar.gz",
+      "sha256": "2097ca273f8947bd62b1c19d40e1111eb106011338ae6be9f2f37cc88911d006",
+      "size": 17042,
+      "token": "https://cpan.metacpan.org/modules/by-module/Package/Package-Generator-1.106.tar.gz",
+      "wanted": "Package-Generator-1.106.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Package-Generator",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.106-1",
+    "name": "perl-Package-Generator",
+    "release": "1",
+    "version": "1.106"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Package-Generator.spec",
+    "gost12": "c10f16ac936c03446030c51855ed6c0ec2825b8c7763f090dfff2e36fd2bb025",
+    "preprocessed_sha256": "381cc38579cb43208976af6b2c7040f739f182ade29ef5b9fbe76e5d4aba0f9f",
+    "sha256": "4fd22e4318a5a73bc041ddfbcd3a85d1860b22ba01ab0e83e2458cfd250c14fd"
+  }
+}

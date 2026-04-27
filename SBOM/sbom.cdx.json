@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Package-Generator"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Package-Generator",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Package-Generator"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.106-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4fd22e4318a5a73bc041ddfbcd3a85d1860b22ba01ab0e83e2458cfd250c14fd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff9bc0f57f30f1fff25c27b555bd485d482834b9554991dc084d5fa1cc9a252d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Package-Generator@1.106-1",
+      "type": "library",
+      "version": "1.106-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2097ca273f8947bd62b1c19d40e1111eb106011338ae6be9f2f37cc88911d006"
+        }
+      ],
+      "name": "Package-Generator-1.106.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/modules/by-module/Package/Package-Generator-1.106.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Package-Generator-1.106.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Package-Generator"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Package-Generator",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Package-Generator"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.106-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4fd22e4318a5a73bc041ddfbcd3a85d1860b22ba01ab0e83e2458cfd250c14fd"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "ff9bc0f57f30f1fff25c27b555bd485d482834b9554991dc084d5fa1cc9a252d"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Package-Generator@1.106-1",
+      "type": "library",
+      "version": "1.106-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
